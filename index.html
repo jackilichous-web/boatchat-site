@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Boatchat</title>
+<title>Boatchat: letters by sail and wagon</title>
 <meta name="description" content="Boatchat: letters carried by wagon and sailing ship, as in the year 1700.">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -25,19 +25,97 @@
   li { margin: 0.35rem 0; }
   nav { margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: 1rem; text-align: center; color: var(--faint); font-size: 0.95rem; }
   nav a { margin: 0 0.5rem; }
+
+  .home main { max-width: 54rem; }
+  .banner { display: block; width: 100%; height: clamp(170px, 30vw, 330px); object-fit: cover; border-radius: 14px; margin-bottom: 1.5rem; }
+  .lead { font-size: 1.15rem; max-width: 40rem; margin: 0 auto; text-align: center; }
+  .soon { text-align: center; margin: 1.25rem 0 0; }
+  .soon span { display: inline-block; border: 1px solid var(--rule); border-radius: 999px; padding: 0.35rem 1rem; font-style: italic; color: var(--faint); }
+  section { margin-top: 3rem; }
+  section > h2 { text-align: center; font-size: 1.4rem; font-weight: normal; margin: 0 0 1rem; }
+  .art { display: inline-block; width: 92px; height: 92px; background: var(--ink); -webkit-mask: var(--src) center / contain no-repeat; mask: var(--src) center / contain no-repeat; }
+  .legs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; text-align: center; }
+  .legs h3, .classes h3 { margin: 0.35rem 0 0.25rem; font-size: 1.05rem; }
+  .legs p, .classes p { margin: 0; color: var(--faint); font-size: 0.95rem; }
+  .shots { display: flex; gap: 1rem; overflow-x: auto; padding: 0.5rem 0.25rem 1rem; scroll-snap-type: x mandatory; }
+  .shots figure { margin: 0; flex: 0 0 min(15rem, 62vw); scroll-snap-align: center; text-align: center; }
+  .shots img { width: 100%; border-radius: 18px; border: 1px solid var(--rule); box-shadow: 0 6px 18px rgba(59, 42, 20, 0.18); }
+  .shots figcaption { font-style: italic; color: var(--faint); font-size: 0.95rem; margin-top: 0.4rem; }
+  .prose { max-width: 40rem; margin: 0 auto; }
+  .log { max-width: 34rem; margin: 1.25rem auto 0; border: 1px solid var(--rule); border-radius: 10px; padding: 0.75rem 1.25rem; }
+  .log p { display: flex; gap: 0.75rem; align-items: flex-start; margin: 0.6rem 0; }
+  .log .art { flex: 0 0 26px; width: 26px; height: 26px; background: var(--link); margin-top: 0.15rem; }
+  .log small { display: block; color: var(--faint); font-style: italic; }
+  .classes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; text-align: center; margin-bottom: 1.75rem; }
+  .pair .art { width: 64px; height: 64px; margin: 0 0.15rem; }
+  .close { text-align: center; font-style: italic; font-size: 1.15rem; margin-top: 3rem; }
+  @media (min-width: 52rem) { .shots { overflow: visible; } .shots figure { flex: 1 1 0; } }
+  @media (max-width: 40rem) { .legs, .classes { grid-template-columns: 1fr; gap: 1.75rem; } }
 </style>
 </head>
-<body>
+<body class="home">
 <main>
+<img class="banner" src="/art/banner.png" alt="A frigate under sail before a setting sun, her mainsail a sealed letter">
 <header>
-  <a href="/"><p class="name">Boatchat</p></a>
-  <p class="tag">Letters carried by wagon and sailing ship, as in the year 1700.</p>
+  <p class="name">Boatchat</p>
+  <p class="tag">Letters by sail and wagon</p>
 </header>
+<p class="lead">Write to a friend anywhere in the world, and your letter goes as letters did around the year 1700: by carrier’s wagon over real roads to the coast, aboard a sailing ship across real seas, and by road again to their door. London to Boston takes weeks. The wait is the point.</p>
+<p class="soon"><span>Coming soon to the App Store</span></p>
 
+<section>
+<h2>How a letter travels</h2>
+<div class="legs">
+  <div><span class="art" style="--src: url(/art/wagon.png)" role="img" aria-label="A carrier’s wagon"></span><h3>By road to the coast</h3><p>A carrier’s wagon over the real roads, stopping at inns on the way.</p></div>
+  <div><span class="art" style="--src: url(/art/merchantman.png)" role="img" aria-label="A merchant ship"></span><h3>Across the sea</h3><p>Aboard the next ship sailing, with the wind, through storms and calms.</p></div>
+  <div><span class="art" style="--src: url(/art/postboy.png)" role="img" aria-label="A post-boy on horseback"></span><h3>To their door</h3><p>By road again, to the area your friend calls home.</p></div>
+</div>
+</section>
 
-<p>Boatchat is a game of letters between friends. Your letter goes the way post went around 1700: by wagon over land and by sailing ship across the sea, and takes days, weeks or months to arrive. Storms, pirates and highwaymen may delay it on the way. Watch it travel on a real map.</p>
-<p>Questions, or something to report: <a href="mailto:contact@boatchat.app">contact@boatchat.app</a>.</p>
+<section>
+<h2>Watch it travel</h2>
+<p class="prose">Follow your letter on a real map: the wagon on the road, the ship at sea, her wake behind her. You never see the route ahead, so part of the pleasure is finding out which way she went.</p>
+<div class="shots">
+  <figure><img src="/art/seas.jpg" alt="The Seas tab: three letters under way across the Atlantic" loading="lazy"><figcaption>Every letter at sea</figcaption></figure>
+  <figure><img src="/art/voyage.jpg" alt="A letter’s voyage from London to Boston on the map" loading="lazy"><figcaption>Her voyage, as it goes</figcaption></figure>
+  <figure><img src="/art/log.jpg" alt="A ship’s log of storms, fog and life aboard" loading="lazy"><figcaption>The ship’s log</figcaption></figure>
+  <figure><img src="/art/letter.jpg" alt="A conversation of letters between two friends" loading="lazy"><figcaption>A correspondence, filed in order</figcaption></figure>
+</div>
+</section>
 
+<section>
+<h2>News comes home late</h2>
+<p class="prose">As in 1700, word of a ship arrives when it arrives. She may be spoken by another vessel mid-ocean, reported overdue, or, rarely, wrecked, with the mailbag sometimes saved and sent on. Storms, fog, calms, pirates and highwaymen keep to real seasons and waters. Most letters arrive; a few are a story.</p>
+<div class="log">
+  <p><span class="art" style="--src: url(/art/storm.png)" aria-hidden="true"></span><span>A great storm in the Bay of Biscay. Topsails reefed; she was driven back and lost time.<small>27 Nov</small></span></p>
+  <p><span class="art" style="--src: url(/art/fog.png)" aria-hidden="true"></span><span>Thick fog over the Channel. The bell was rung through the night.<small>17 Nov</small></span></p>
+  <p><span class="art" style="--src: url(/art/spoken.png)" aria-hidden="true"></span><span>A Dutch packet spoke the Swallow in 35° N, 24° W: much battered by the weather, but all well.<small>3 Dec</small></span></p>
+  <p><span class="art" style="--src: url(/art/news.png)" aria-hidden="true"></span><span>Word reached Falmouth that the Swallow had gone to pieces on the Scilly rocks.<small>10 Dec</small></span></p>
+  <p><span class="art" style="--src: url(/art/found.png)" aria-hidden="true"></span><span>Salvagers brought the mailbag into Falmouth.<small>19 Dec</small></span></p>
+</div>
+</section>
+
+<section>
+<h2>A post of your own</h2>
+<div class="classes">
+  <div><span class="pair"><span class="art" style="--src: url(/art/wagon.png)" aria-hidden="true"></span><span class="art" style="--src: url(/art/merchantman.png)" aria-hidden="true"></span></span><h3>Ordinary Post</h3><p>The common carrier and a trading ship. Slow and unguarded.</p></div>
+  <div><span class="pair"><span class="art" style="--src: url(/art/postboy.png)" aria-hidden="true"></span><span class="art" style="--src: url(/art/packet.png)" aria-hidden="true"></span></span><h3>General Post</h3><p>Post-boys riding relays, and the mail packet through the canals.</p></div>
+  <div><span class="pair"><span class="art" style="--src: url(/art/express.png)" aria-hidden="true"></span><span class="art" style="--src: url(/art/frigate.png)" aria-hidden="true"></span></span><h3>Express</h3><p>An express rider post-haste, and a frigate of the navy.</p></div>
+</div>
+<p class="prose">In 1700 “a post” was the courier who carried the mail. Yours carries one letter at a time to any friend, and their reply comes back in it free. Send a fair copy by a second ship, as merchants did, in case the first is lost. Each post keeps a Time Bill: every letter it has carried, every port called and every storm weathered.</p>
+</section>
+
+<section>
+<h2>The Frank</h2>
+<p class="prose">Named for the franking privilege, by which members of Parliament sent their letters free. Hold the Frank and your posts are underwritten, as ships were in the coffee houses of London: any you lose are replaced. It also brings fair copies each month, names for your posts and the ships they sail in, a weekly Shipping List of your letters’ news, and letter paper and wax of your choosing.</p>
+</section>
+
+<section>
+<h2>Between friends</h2>
+<p class="prose">You write only to friends who accept your request, found by invite code or exact username; nobody can browse for strangers. Your home is kept only as an area about 25 km across, never your exact location. Boatchat is for ages 13 and over.</p>
+</section>
+
+<p class="close">Slow, warm and a little unpredictable: a correspondence, the old way.</p>
 <nav><a href="/support/">Support</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Use</a> · <a href="mailto:contact@boatchat.app">Contact</a></nav>
 </main>
 </body>
