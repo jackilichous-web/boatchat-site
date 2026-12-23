@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An invitation · Boatchat</title>
+<meta name="description" content="Boatchat: letters carried by wagon and sailing ship, as in the year 1700.">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://boatchat.app/add/">
+<meta property="og:title" content="An invitation to write, by Boatchat">
+<meta property="og:description" content="Letters carried by wagon and sailing ship, as in the year 1700.">
+<meta property="og:image" content="https://boatchat.app/art/banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { color-scheme: light dark; --paper: #f4ecd8; --ink: #2b2118; --faint: #6b5a48; --rule: #c9b48f; --link: #7a3b1d; }
+  @media (prefers-color-scheme: dark) { :root { --paper: #1d1813; --ink: #eadfc8; --faint: #b3a387; --rule: #4a3d2e; --link: #e0a172; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.6 Georgia, 'Iowan Old Style', 'Palatino Linotype', serif; }
+  main { max-width: 40rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  header { text-align: center; border-bottom: 1px solid var(--rule); padding-bottom: 1.25rem; margin-bottom: 1.5rem; }
+  header a { color: inherit; text-decoration: none; }
+  .name { font-size: 2.2rem; letter-spacing: 0.02em; margin: 0; }
+  .tag { font-style: italic; color: var(--faint); margin: 0.25rem 0 0; }
+  h1 { font-size: 1.6rem; margin: 0 0 0.25rem; font-weight: normal; }
+  h2 { font-size: 1.15rem; margin: 2rem 0 0.5rem; }
+  .date { color: var(--faint); font-style: italic; margin: 0 0 1.5rem; }
+  a { color: var(--link); }
+  ul { padding-left: 1.25rem; }
+  li { margin: 0.35rem 0; }
+  nav { margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: 1rem; text-align: center; color: var(--faint); font-size: 0.95rem; }
+  nav a { margin: 0 0.5rem; }
+
+  .button { display: inline-block; min-width: min(20rem, 100%); padding: 0.7rem 1.5rem; border: 1px solid var(--red); border-radius: 999px; background: var(--red); color: #fbf4e4; font: inherit; font-weight: bold; text-align: center; text-decoration: none; }
+  :root { --red: #8e1b1b; }
+  @media (prefers-color-scheme: dark) { :root { --red: #c0453a; } }
+
+  /* The way into the app is near the top, for those who have it already. */
+  .asked main { padding-top: 1.25rem; }
+  .asked header { padding-bottom: 0.9rem; margin-bottom: 1.1rem; }
+  .mark { display: block; margin: 0 auto 0.25rem; border-radius: 14px; }
+  .asked .name { font-size: 1.6rem; line-height: 1.25; }
+  .asked .tag { margin: 0; }
+  .asked h1 { font-size: 1.5rem; line-height: 1.25; text-align: center; text-wrap: balance; margin: 0 0 0.6rem; }
+  .lead { text-align: center; text-wrap: balance; margin: 0; }
+  .steps { list-style: none; counter-reset: step; margin: 1.25rem 0; padding: 0; }
+  .steps > li { counter-increment: step; margin: 0 0 1rem; padding: 0.9rem 1.25rem 1.2rem; border: 1px solid var(--rule); border-radius: 14px; background: var(--card); text-align: center; }
+  .steps h2 { margin: 0; }
+  .steps h2::before { content: counter(step) ". "; }
+  .steps p { margin: 0.2rem 0 0.75rem; text-wrap: balance; }
+  .steps p.or { margin: 1.25rem 0 0.35rem; color: var(--faint); }
+  .soon { display: inline-block; border: 1px solid var(--rule); border-radius: 999px; padding: 0.35rem 1rem; font-style: italic; color: var(--faint); }
+  .code { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; align-items: center; }
+  .code code { font: bold 1.5rem/1.3 ui-monospace, Menlo, Consolas, monospace; letter-spacing: 0.12em; user-select: all; -webkit-user-select: all; }
+  .code button { font: inherit; font-size: 0.95rem; color: var(--ink); background: none; border: 1px solid var(--rule); border-radius: 999px; padding: 0.3rem 1rem; cursor: pointer; }
+  .small { color: var(--faint); font-size: 0.95rem; text-align: center; text-wrap: balance; }
+  :root { --card: #faf3e2; }
+  @media (prefers-color-scheme: dark) { :root { --card: #241b12; } }
+  .without { display: none; }
+  .no-code .with { display: none; }
+  .no-code .without { display: block; }
+</style>
+</head>
+<body class="asked">
+<main>
+<header>
+  <a href="/"><img class="mark" src="/apple-touch-icon.png" alt="" width="64" height="64"><p class="name">Boatchat</p></a>
+  <p class="tag">Letters by sail and wagon</p>
+</header>
+<h1>A friend would like to write to you</h1>
+<p class="lead">Your letters would go as they did around 1700: by wagon over real roads, and by sailing ship across real seas. The wait is the point.</p>
+<ol class="steps">
+  <li>
+    <h2>Get Boatchat</h2>
+    <p>For iPhone, for ages 13 and over.</p>
+    <span class="soon">Coming soon to the App Store</span>
+  </li>
+  <li>
+    <h2>Open the invitation</h2>
+    <div class="with">
+      <p>Once you have it, come back to this page and tap:</p>
+      <a class="button" id="open" href="boatchat://">Open in Boatchat</a>
+      <p class="or">Or type your friend’s code in the app, under Crew:</p>
+      <div class="code"><code id="code">it follows the # in this page’s address</code><button type="button" id="copy">Copy</button></div>
+    </div>
+    <p class="without">This link has lost its code on the way. Ask your friend to send it again, or for the code itself, which you can type in the app under Crew.</p>
+  </li>
+</ol>
+<p class="small">Not from anyone you know? Then leave it be. Nobody can write to you on Boatchat unless you have both agreed.</p>
+<nav><a href="/support/">Support</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Use</a> · <a href="/child-safety/">Child safety</a> · <a href="mailto:contact@boatchat.app">Contact</a></nav>
+</main>
+<script>
+(function () {
+  var by = function (id) { return document.getElementById(id); };
+  function read() {
+    var found = /^#\/?([0-9A-Za-z._]{3,40})(?:[\/?&].*)?$/.exec(location.hash);
+    document.body.className = found ? 'asked' : 'asked no-code';
+    if (!found) return;
+    by('code').textContent = found[1];
+    by('open').href = 'boatchat://add/' + found[1];
+  }
+  by('copy').onclick = function () {
+    var button = this;
+    var chosen = getSelection();
+    chosen.selectAllChildren(by('code'));
+    var said = function (text) { button.textContent = text; setTimeout(function () { button.textContent = 'Copy'; }, 2000); };
+    if (!navigator.clipboard) return said('Now copy it');
+    navigator.clipboard.writeText(by('code').textContent).then(function () { chosen.removeAllRanges(); said('Copied'); }, function () { said('Now copy it'); });
+  };
+  addEventListener('hashchange', read);
+  read();
+})();
+</script>
+</body>
+</html>

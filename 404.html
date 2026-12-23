@@ -35,6 +35,12 @@
 </header>
 <h1>Lost at sea</h1>
 
+<script>
+(function () {
+  var found = /^\/add\/(?:%23)?([0-9A-Za-z._]{3,40})\/?$/.exec(location.pathname);
+  if (found) location.replace('/add/#' + found[1]);
+})();
+</script>
 <p>No page by that name came into port. Try the links below.</p>
 
 <nav><a href="/support/">Support</a> · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Use</a> · <a href="/child-safety/">Child safety</a> · <a href="mailto:contact@boatchat.app">Contact</a></nav>
